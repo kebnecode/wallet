@@ -1,0 +1,17 @@
+com\wallet\controllers\TestController.class
+com\wallet\models\TransactionType.class
+com\wallet\repositories\TransactionRepository.class
+com\wallet\controllers\WalletController.class
+com\wallet\controllers\PaymentController.class
+com\wallet\services\UserService.class
+com\wallet\controllers\UserController.class
+com\wallet\models\Transaction.class
+com\wallet\services\WalletService.class
+com\wallet\config\SecurityConfig.class
+com\wallet\WalletApplication.class
+com\wallet\repositories\UserRepository.class
+com\wallet\repositories\WalletRepository.class
+com\wallet\services\TransactionService.class
+com\wallet\models\Wallet.class
+com\wallet\services\InterswitchPaymentService.class
+com\wallet\models\User.class
